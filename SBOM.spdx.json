@@ -2,23 +2,23 @@
   "SPDXID": "SPDXRef-DOCUMENT",
   "spdxVersion": "SPDX-2.3",
   "creationInfo": {
-    "created": "2025-08-24T08:18:53Z",
+    "created": "2026-08-25T03:48:33Z",
     "creators": [
       "Organization: NXP"
     ],
-    "licenseListVersion": "3.20"
+    "licenseListVersion": "3.28"
   },
-  "name": "pytorch-release-LF_6.12.34_2.1.0",
+  "name": "pytorch-release-lf-6.18.37-2.1.0",
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://nxp.com/spdx/930b159e-37ac-4bda-801e-ac51fe8113b6",
+  "documentNamespace": "https://nxp.com/spdx/b638cf6f-ce9c-4b46-b12c-a21bbc54272d",
   "packages": [
     {
-      "SPDXID": "SPDXRef-package-930b159e-37ac-4bda-801e-ac51fe8113b6",
+      "SPDXID": "SPDXRef-package-b638cf6f-ce9c-4b46-b12c-a21bbc54272d",
       "name": "pytorch-release",
-      "versionInfo": "LF_6.12.34_2.1.0",
-      "licenseConcluded": "(BSD-3-Clause)",
-      "licenseDeclared": "(BSD-3-Clause)",
-      "downloadLocation": "https://github.com/nxp-imx/pytorch-release -b lf-6.12.34-2.1.0",
+      "versionInfo": "lf-6.18.37-2.1.0",
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "downloadLocation": "https://github.com/nxp-imx/pytorch-release -b lf-6.18.37-2.1.0",
       "originator": "Organization: NXP",
       "supplier": "NOASSERTION",
       "externalRefs": [],
@@ -29,7 +29,7 @@
     {
       "spdxElementId": "SPDXRef-DOCUMENT",
       "relationshipType": "DESCRIBES",
-      "relatedSpdxElement": "SPDXRef-package-930b159e-37ac-4bda-801e-ac51fe8113b6"
+      "relatedSpdxElement": "SPDXRef-package-b638cf6f-ce9c-4b46-b12c-a21bbc54272d"
     }
   ]
 }
